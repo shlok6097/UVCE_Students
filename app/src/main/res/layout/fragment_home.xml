@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@android:color/white">
+
+    <TextView
+        android:id="@+id/tvWarning"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⚠ Attention!\nYour account may be blocked if any misuse is detected.\nWe are not responsible for any consequences of such actions.\nIf you face any issues or need assistance, please visit the HOD office."
+        android:textColor="@android:color/holo_red_dark"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:gravity="center"
+        android:background="@drawable/warning_box"
+        android:layout_margin="16dp"
+        android:visibility="gone"/>
+
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter Attendance Code"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_marginBottom="20dp"/>
+
+    <LinearLayout
+        android:id="@+id/llCodeContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp">
+
+        <EditText
+            android:id="@+id/etDigit1"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:background="@drawable/code_box_bg"
+            android:maxLength="1"
+            android:inputType="textNoSuggestions"
+            android:textColor="@color/black"
+            android:imeOptions="actionNext" />
+
+        <EditText
+            android:id="@+id/etDigit2"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:background="@drawable/code_box_bg"
+            android:maxLength="1"
+            android:textColor="@color/black"
+            android:inputType="textNoSuggestions"
+            android:imeOptions="actionNext"
+            android:layout_marginStart="8dp" />
+
+        <EditText
+            android:id="@+id/etDigit3"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:background="@drawable/code_box_bg"
+            android:maxLength="1"
+            android:textColor="@color/black"
+            android:inputType="textNoSuggestions"
+            android:imeOptions="actionNext"
+            android:layout_marginStart="8dp" />
+
+        <EditText
+            android:id="@+id/etDigit4"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:background="@drawable/code_box_bg"
+            android:maxLength="1"
+            android:inputType="textNoSuggestions"
+            android:layout_marginStart="8dp" />
+
+    </LinearLayout>
+
+
+
+
+    <!-- Submit button -->
+    <Button
+        android:id="@+id/btnSubmitAttendance"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Submit"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@android:color/holo_blue_dark"
+        android:textColor="@android:color/white"/>
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:text="Attendance Books"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvAttendance"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

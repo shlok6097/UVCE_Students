@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Core Theme -->
+    <color name="appBackground">#121212</color> <!-- Dark base -->
+    <color name="glassBackground">#26FFFFFF</color> <!-- Transparent white -->
+
+    <!-- Primary (Red) -->
+    <color name="primaryButtonStart">#C62828</color>
+    <color name="primaryButtonEnd">#E53935</color>
+    <color name="primaryButtonText">#FFFFFF</color>
+
+    <!-- Secondary (Green) -->
+    <color name="secondaryButtonStart">#1B5E20</color>
+    <color name="secondaryButtonEnd">#388E3C</color>
+    <color name="secondaryButtonText">#FFFFFF</color>
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorAccent">#FFFFFF</color>
+
+    <!-- Neutral / Glass Button -->
+    <color name="glassButtonBackground">#26FFFFFF</color>
+    <color name="glassButtonBorder">#40FFFFFF</color>
+    <color name="glassButtonText">#FFD54F</color> <!-- Gold accent -->
+
+    <!-- Typography -->
+    <color name="headingText">#FFFFFF</color>
+    <color name="subheadingText">#FFD54F</color>
+    <color name="bodyText">#E0E0E0</color>
+    <color name="linkText">#E53935</color>
+    <color name="lblack">#06161B</color>
+    <color name="dark_navy">#11212D</color>
+    <color name="muted_teal">#253745</color>
+    <color name="slate_gray">#4A5C6A</color>
+    <color name="light_gray_blue">#9BA8AB</color>
+    <color name="very_light_gray">#CCD0CF</color>
+    <color name="text_input_layout_stroke_color">#4A5C6A</color>
+
+
+
+    <color name="button_primary">#6A7BFF</color>
+    <color name="button_secondary">#30B7FF</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="text_primary">#13141F</color>
+    <color name="text_on_primary">#FFFFFFFF</color>
+    <color name="error_red">#F07067</color>
+    <color name="bottom_nav_bg">#13141F</color>
+    <color name="shadow_color">#1A13141F</color>
+</resources>

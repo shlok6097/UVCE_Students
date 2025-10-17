@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Task/Habit Title -->
+    <EditText
+        android:id="@+id/taskNameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Task/Habit title"
+        android:inputType="text"
+        android:padding="12dp"
+        android:background="@drawable/edit_text_bg"/>
+
+    <!-- Completed Checkbox -->
+    <CheckBox
+        android:id="@+id/completedCheckBox"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Completed"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Habit Toggle Button -->
+    <Button
+        android:id="@+id/habitToggleButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Habit: No"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Due Date Picker -->
+    <TextView
+        android:id="@+id/dueDateTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Due Date"
+        android:textSize="16sp"
+        android:padding="12dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/edit_text_bg"
+        android:gravity="center_vertical"/>
+</LinearLayout>
